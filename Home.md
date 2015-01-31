@@ -4,6 +4,7 @@ Current status is WIP. Suggestions are welcome.
 
 ### Why git-aflow?
 The common point of many git workflows is a usage of topic-branches for development and various integration branches for testing and releases. Keeping changes in topic branches only allows maintainer to select which changes to merge into integration branch. Also, when integration branch history consist of topic merges only, it’s easy to say what changes are included.
+
 The downside of this approach is the fact that conflicts between topic-branches are solved when a topics got merged into integration branches by a person (e.g., maintainer or release-manager) who don’t necessarily knows how to do this right.
 
 ### The main idea
@@ -11,4 +12,5 @@ Git-aflow main idea is that there is a special integration branch (named ‘deve
 
 ### License
 Git-aflow is free software; you can redistribute it and/or modify it under the terms of the GNU LGPL as published by the Free Software Foundation; either version 2.1 of the GNU LGPL, or (at your option) any later version.
+
 Git-aflow is distributed WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
