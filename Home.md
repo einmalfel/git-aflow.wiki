@@ -1,5 +1,12 @@
 Git-aflow is an alternative to well known git branching model git-flow. As git-flow, git-aflow is meant to be used with a command-line tool (git-af) which automates things.
 
+Some CLI commands for quick start:
+
+    pip3 install gitaflow  # install from PYPI
+    git af init IterName   # init git-aflow in existing git repo and starts first iteration
+    git af -h              # list commands
+    git af <command> -h    # get short usage description
+
 Current status is WIP. Suggestions are welcome.
 
 ### Why git-aflow?
