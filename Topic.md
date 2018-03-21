@@ -8,4 +8,4 @@ Typical topic lifecycle looks like:
 * Maintainer merges topics he consider good (useful for project/passing code review/not breaking things. Depends on the exact workflow) into staging branch via `git af checkout staging && git af merge TopicName`.
 * Later, maintainer merges topics he consider ready for end-user into master branch (e.g.: maintainer could stabilize staging and take all its topic into master via `git checkout master && git af merge -a`).
 * Release manager could take a topic from master, staging or develop into it's release branch. E.g: `git af merge TopicName -s staging`.
-* If at some point it turned out that topic is flawed (buggy/underdone), developer could try to fix it by continuing (`git af continue TopicName`) the topic and merging new version again into develop branch. The staging-master-release sequence have to be repeated for this new version.
+* If at some point it turned out that topic is flawed (buggy/underdone), developer could try to fix it by continuing (`git af continue TopicName`) the topic and merging new version again into develop branch. The staging-master-release sequence has to be repeated for this new version.
